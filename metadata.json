@@ -1,0 +1,5 @@
+{
+  "name": "SpikeSentry PDB Analyzer",
+  "description": "A high-precision analytical tool for evaluating SARS-CoV-2 Spike protein immune escape risks based on biophysical properties and structural data.",
+  "requestFramePermissions": []
+}
